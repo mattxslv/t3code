@@ -1,0 +1,36 @@
+diff --git a/dist/cjs/sdkProtocolVersion.js b/dist/cjs/sdkProtocolVersion.js
+index cad8ce725e22559e568b83bb850e9a7f955ceaa2..41b3ebcf095fca5a26add9ad5b3439627543e5bf 100644
+--- a/dist/cjs/sdkProtocolVersion.js
++++ b/dist/cjs/sdkProtocolVersion.js
+@@ -22,7 +22,7 @@ __export(sdkProtocolVersion_exports, {
+   getSdkProtocolVersion: () => getSdkProtocolVersion
+ });
+ module.exports = __toCommonJS(sdkProtocolVersion_exports);
+-const SDK_PROTOCOL_VERSION = 3;
++const SDK_PROTOCOL_VERSION = 4;
+ function getSdkProtocolVersion() {
+   return SDK_PROTOCOL_VERSION;
+ }
+diff --git a/dist/sdkProtocolVersion.d.ts b/dist/sdkProtocolVersion.d.ts
+index f96e59ccb813923bf50af31e408312de145eaa9c..229a61aaeb6ec3eba1d6383c2ad6ebb2ed30a320 100644
+--- a/dist/sdkProtocolVersion.d.ts
++++ b/dist/sdkProtocolVersion.d.ts
+@@ -2,7 +2,7 @@
+  * The SDK protocol version.
+  * This must match the version expected by the copilot-agent-runtime server.
+  */
+-export declare const SDK_PROTOCOL_VERSION = 3;
++export declare const SDK_PROTOCOL_VERSION = 4;
+ /**
+  * Gets the SDK protocol version.
+  * @returns The protocol version number
+diff --git a/dist/sdkProtocolVersion.js b/dist/sdkProtocolVersion.js
+index 0983b6c8b73be8d863a6fac3b0f46b4666233a76..802dd50725ff05c23c321ee22565ab9aba57df42 100644
+--- a/dist/sdkProtocolVersion.js
++++ b/dist/sdkProtocolVersion.js
+@@ -1,4 +1,4 @@
+-const SDK_PROTOCOL_VERSION = 3;
++const SDK_PROTOCOL_VERSION = 4;
+ function getSdkProtocolVersion() {
+   return SDK_PROTOCOL_VERSION;
+ }

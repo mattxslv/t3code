@@ -411,6 +411,8 @@ patchedDependencies:
   # Observe the owned host exit independently of descendants retaining its stdio.
   "@muse-code/sdk@1.4.6": patches/@muse-code__sdk@1.4.6.patch
   app-builder-lib@26.16.1: patches/app-builder-lib@26.16.1.patch
+  # Copilot CLI 1.0.115 reports protocol v4; the probe RPCs T3 uses are unchanged, but no SDK release accepts v4 yet.
+  '@github/copilot-sdk@1.0.28': patches/@github__copilot-sdk@1.0.28.patch
 
 peerDependencyRules:
   allowAny:

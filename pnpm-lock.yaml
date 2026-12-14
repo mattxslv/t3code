@@ -365,6 +365,7 @@ patchedDependencies:
   '@expo/metro-config@58.0.14': 90fa980e8b6480631fb2fbb04559834e3c612db40c550cd828f11be297d8d760
   '@expo/ui@58.0.20': 64559cb60723e19a8a72256d4c78d1315d937a7af3b32d19860ea596f88736ce
   '@ff-labs/fff-node@0.11.0': cc71fcec015f4d39bc96ae2e2bf6b0ca678124c722c66a7841efce9d34b5983c
+  '@github/copilot-sdk@1.0.28': fc12b3818513a08d1c7998aa574a2e81cbeec4f3bd8e76de42819874f5dbd6e7
   '@legendapp/list@3.3.5': 6cbdacd8c380d9a5afb9f73d4198dc2cc44be6ef28a955b1183c781469307896
   '@muse-code/sdk@1.4.6': 7b495b607fc5d76b444c7c4d58821e839726a30e6f3c53564f0d59f2d5b42101
   '@pierre/diffs@1.6.1': 4645364ddf113e48e8827f3b4966b3b1ff745317011e5a3d904e2d8672dee7dc
@@ -1674,7 +1675,7 @@ importers:
     dependencies:
       '@github/copilot-sdk':
         specifier: 1.0.28
-        version: 1.0.28
+        version: 1.0.28(patch_hash=fc12b3818513a08d1c7998aa574a2e81cbeec4f3bd8e76de42819874f5dbd6e7)
       '@t3tools/contracts':
         specifier: workspace:*
         version: link:../contracts
@@ -14722,7 +14723,7 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.0': {}
 
-  '@github/copilot-sdk@1.0.28':
+  '@github/copilot-sdk@1.0.28(patch_hash=fc12b3818513a08d1c7998aa574a2e81cbeec4f3bd8e76de42819874f5dbd6e7)':
     dependencies:
       koffi: 3.2.1
       vscode-jsonrpc: 8.2.1
